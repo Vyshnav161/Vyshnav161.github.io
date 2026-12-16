@@ -81,19 +81,6 @@
     addEventListener('resize',place);addEventListener('load',place);setTimeout(place,300);
   }
 
-  /* typing */
-  var t=$('#typed');
-  if(t){
-    var words=['Flutter apps','healthcare software','medical machine integrations','things people use daily'],wi=0,ci=0,del=false;
-    if(reduce){t.textContent=words[0];t.style.animation='none';t.style.border='0'}
-    else (function tick(){
-      var w=words[wi];t.textContent=w.slice(0,ci);
-      if(!del&&ci===w.length){del=true;return setTimeout(tick,1600)}
-      if(del&&ci===0){del=false;wi=(wi+1)%words.length}
-      ci+=del?-1:1;setTimeout(tick,del?35:70);
-    })();
-  }
-
   /* spotlight, tilt, magnetic buttons */
   $$('.spot').forEach(function(c){
     c.addEventListener('mousemove',function(e){
@@ -166,7 +153,9 @@
   }
 
   /* particle constellation */
-  if(!reduce){
+  var home=d.body.classList.contains('portfolio-home');
+  var narrow=matchMedia('(max-width: 820px)');
+  if(!reduce&&(!home||!narrow.matches)){
     var c=d.createElement('canvas');c.id='fx';c.setAttribute('aria-hidden','true');
     var bg=$('.bg');if(bg&&bg.parentNode)bg.parentNode.insertBefore(c,bg.nextSibling);else d.body.insertBefore(c,d.body.firstChild);
     var ctx=c.getContext('2d'),W=0,H=0,DPR=Math.min(devicePixelRatio||1,2),P=[],cols=['255,143,199','167,139,250','92,200,255'];
@@ -177,7 +166,7 @@
     };
     size();var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(size,200)});
     (function frame(){
-      if(!d.hidden){
+      if(!d.hidden&&(!home||!narrow.matches)){
         ctx.clearRect(0,0,W,H);
         for(var i=0;i<P.length;i++){
           var p=P[i];
