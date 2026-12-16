@@ -101,6 +101,7 @@
         root.style.setProperty('--portfolio-nav-clearance',Math.ceil(bottom+16)+'px');
         var marker=bottom+36, next=0;
         secs.forEach(function(sec,i){if(sec&&sec.getBoundingClientRect().top<=marker)next=i});
+        if(next>0&&root.scrollHeight-window.scrollY-innerHeight<=6)next=links.length-1;
         active(next);if(!hov)move(cur);
       }
       function queueNav(){if(!queued){queued=true;requestAnimationFrame(syncNav)}}
