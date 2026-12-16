@@ -453,3 +453,17 @@ nav.static a.active{background:linear-gradient(135deg,rgba(255,143,199,.34),rgba
 .showcase-pro-icon{width:72px;height:72px;border-radius:17px}
 .showcase-pro>.btn{min-height:44px;padding:9px 13px;margin:0;font-size:.83rem;justify-self:start}
 @media(max-width:660px){.showcase-pro{grid-template-columns:50px minmax(0,1fr);gap:12px}.showcase-pro-icon{width:50px;height:50px;border-radius:12px;align-self:start}.showcase-pro>.btn{grid-column:2}}
+/* Experience: professional project cards, separate from personal work. */
+.professional-projects{margin-top:38px}
+.professional-projects h3{margin:0 0 6px;font-size:clamp(1.55rem,3vw,2.2rem);letter-spacing:-.025em;line-height:1.15}
+.professional-intro{margin:0 0 19px;color:var(--muted)}
+.professional-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.professional-card{--pro-accent:#e0bbff;display:flex;flex-direction:column;min-width:0;padding:clamp(17px,2.5vw,27px);border:1px solid #b7a0e84d;border-top:2px solid var(--pro-accent);border-radius:19px;background:linear-gradient(145deg,#221936,#15142b);box-shadow:0 12px 34px #0a061b45}
+.professional-card.pro-tasheel{--pro-accent:#ffacd8}
+.professional-card.pro-doc{--pro-accent:#9bdcff}
+.professional-card.pro-patient{--pro-accent:#afacef}
+.professional-kicker{font-size:.7rem;font-weight:800;letter-spacing:.1em;color:var(--pro-accent)}
+.professional-card h4{font-size:clamp(1.18rem,2.4vw,1.5rem);line-height:1.2;margin:9px 0 8px}
+.professional-card p{margin:0;color:var(--muted)}
+.professional-card .chips{margin-top:auto;padding-top:16px}
+@media(max-width:660px){.professional-grid{grid-template-columns:1fr;gap:12px}.professional-projects{margin-top:28px}}
