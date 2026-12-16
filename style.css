@@ -467,3 +467,24 @@ nav.static a.active{background:linear-gradient(135deg,rgba(255,143,199,.34),rgba
 .professional-card p{margin:0;color:var(--muted)}
 .professional-card .chips{margin-top:auto;padding-top:16px}
 @media(max-width:660px){.professional-grid{grid-template-columns:1fr;gap:12px}.professional-projects{margin-top:28px}}
+/* Keep the floating portfolio navigation clear of browser chrome. */
+html{scroll-padding-top:var(--portfolio-nav-clearance,90px)}
+.portfolio-home>.portfolio-nav{
+  top:calc(var(--portfolio-viewport-top,0px) + max(24px,calc(env(safe-area-inset-top,0px) + 12px)));
+  justify-content:center;flex-wrap:wrap;width:max-content;max-width:calc(100vw - 24px);overflow:visible;
+  border-radius:24px;background:rgba(14,9,32,.92)
+}
+.portfolio-nav .ind{top:0;bottom:auto}
+.portfolio-home .hero{padding-top:max(108px,calc(var(--portfolio-nav-clearance,90px) + 16px))}
+.portfolio-projects>.wrap>.sub{margin-bottom:6px}
+.personal-repo-link{margin:0 0 20px;min-height:30px}
+.portfolio-projects .professional-projects{margin-top:40px}
+@media(max-width:740px){
+  .portfolio-home>.portfolio-nav{gap:2px 1px;padding:5px;max-width:calc(100vw - 20px)}
+  .portfolio-home>.portfolio-nav a{padding:8px 9px;font-size:.77rem}
+  .portfolio-home>.portfolio-nav .brand{padding:3px 7px;margin-right:0}
+  .portfolio-home .hero{padding-top:max(124px,calc(var(--portfolio-nav-clearance,108px) + 12px))}
+}
+@media(max-height:460px) and (orientation:landscape){
+  .portfolio-home>.portfolio-nav{top:calc(var(--portfolio-viewport-top,0px) + max(12px,env(safe-area-inset-top,0px)))}
+}
