@@ -28,7 +28,7 @@ body.moved #glow,body.moved #ring{opacity:1}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 
 /* ---------- nav ---------- */
-nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:200;display:flex;gap:2px;align-items:center;padding:6px;border-radius:999px;background:rgba(14,9,32,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);box-shadow:0 10px 40px rgba(0,0,0,.35);max-width:calc(100vw - 20px);overflow-x:auto;scrollbar-width:none}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:200;display:flex;gap:2px;align-items:center;padding:6px;border-radius:999px;background:rgba(14,9,32,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);box-shadow:0 10px 40px rgba(0,0,0,.35);width:max-content;max-width:calc(100vw - 20px);overflow-x:auto;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
 nav a{position:relative;z-index:1;padding:8px 15px;border-radius:999px;font-size:.88rem;color:var(--muted);white-space:nowrap;transition:color .25s}
 nav a:hover,nav a.active{color:#fff}
@@ -90,6 +90,7 @@ nav .ind{position:absolute;top:6px;bottom:6px;left:0;border-radius:999px;backgro
 .track em{font-style:normal;color:var(--a1);align-self:center;font-size:1.3rem}
 @keyframes mq{to{transform:translateX(-50%)}}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:26px;background:var(--glass);overflow:hidden}
+.stats.s3{grid-template-columns:repeat(3,1fr)}
 .stat{padding:32px 18px;text-align:center;border-right:1px solid var(--line)}
 .stat:last-child{border-right:0}
 .stat b{display:block;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.05;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -292,7 +293,7 @@ main{overflow-x:clip}
   nav{gap:0;padding:5px}nav a{padding:8px 10px;font-size:.78rem}
   .featured{grid-template-columns:1fr;padding:30px}
   .steps2{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats,.stats.s3{grid-template-columns:repeat(2,1fr)}
   .stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
   section{padding:58px 0}
   .legal{padding:24px}
