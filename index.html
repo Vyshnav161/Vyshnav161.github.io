@@ -18,19 +18,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://vyshnav161.github.io/og-image.png">
 <link rel="stylesheet" href="/style.css">
-<link rel="stylesheet" href="/portfolio.css">
 </head>
-<body class="portfolio-home stellar-edition">
-<a class="edition-skip" href="#projects">Skip to projects</a>
+<body>
 <div id="progress"></div>
 <div class="bg"><div class="sheen"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grain"></div></div>
 
-<nav class="portfolio-nav" aria-label="Main navigation">
-  <a class="brand" href="/" aria-label="Vyra Technologies home"><img src="/icon-192.png" alt="" width="28" height="28"><span>VYRA <small>PORTFOLIO</small></span></a>
-  <a href="#home" class="active" aria-current="location">Home</a>
-  <a href="#projects">Projects</a>
+<nav>
+  <a class="brand" href="/" aria-label="Vyra Technologies"><img src="/icon-192.png" alt="" width="28" height="28"><span>Vyra</span></a>
+  <a href="#home" class="active">Home</a>
   <a href="#about">About</a>
   <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#apps">Apps</a>
   <a href="#experience">Experience</a>
   <a href="/github/">GitHub</a>
   <a href="#contact">Contact</a>
@@ -38,134 +37,53 @@
 
 <header class="hero" id="home">
 <div class="wrap">
-  <div class="hero-copy edition-intro">
-    <span class="edition-kicker"><span aria-hidden="true">✦</span> SOFTWARE ENGINEER <em></em> KERALA, INDIA</span>
-    <h1 class="edition-name">Vyshnav <span>Aju</span></h1>
-    <p class="edition-role">I build Flutter apps and connect medical devices to hospital systems.</p>
-    <div class="portfolio-actions hero-actions"><a class="btn primary" href="#projects">See my work <span aria-hidden="true">↘</span></a><a class="btn ghost" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
-    <p class="edition-availability"><i class="dot" aria-hidden="true"></i> Open to new projects</p>
+  <div class="hero-copy">
+    <span class="pill up" style="--l:0"><i class="dot"></i> Open to new projects</span>
+    <h1 class="hero-h">
+      <span class="line"><span class="up hi" style="--l:1">Hi, I'm</span></span>
+      <span class="line big"><span class="up" style="--l:2"><span class="grad">Vyshnav</span></span></span>
+      <span class="line role"><span class="up" style="--l:4">I build <span class="typed" id="typed"></span></span></span>
+    </h1>
+    <p class="lead up" style="--l:5">Engineer (Flutter apps and machine integration) and healthcare tech specialist from Kollam, Kerala, India. I build healthcare apps, connect medical machines to hospital systems, and make software that puts users first.</p>
+    <div class="up" style="--l:6"><a class="btn primary" href="#projects">See my work &rarr;</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+    <div class="scroll-hint up" style="--l:7"><div class="mouse"></div> Scroll to explore</div>
   </div>
-  <div class="orbit-wrap edition-orbit">
-    <span class="orbit-caption"><b aria-hidden="true">✦</b> VYRA TECHNOLOGIES</span>
+  <div class="orbit-wrap up" style="--l:3">
     <div class="orbit">
       <div class="ring" style="--r:200px"><i style="--a:-90deg"><b>Flutter</b></i><i style="--a:0deg"><b>Dart</b></i><i style="--a:90deg"><b>C#</b></i><i style="--a:180deg"><b>PHP</b></i></div>
       <div class="ring r2" style="--r:134px"><i style="--a:-45deg"><b>.NET</b></i><i style="--a:45deg"><b>SQLite</b></i><i style="--a:135deg"><b>REST</b></i><i style="--a:225deg"><b>UI/UX</b></i></div>
       <div class="core" aria-label="Vyra Technologies mark"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fc7"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#5cc8ff"/></linearGradient></defs><ellipse cx="100" cy="102" rx="80" ry="25" transform="rotate(-24 100 102)" fill="none" stroke="url(#cg)" stroke-opacity=".6" stroke-width="3" stroke-dasharray="1 8" stroke-linecap="round"/><path d="M64 64 L100 136 L136 64" fill="none" stroke="url(#cg)" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/><circle cx="172" cy="70" r="11" fill="#5cc8ff" fill-opacity=".28"/><circle cx="172" cy="70" r="6.5" fill="#5cc8ff"/><circle cx="28" cy="134" r="11" fill="#ff8fc7" fill-opacity=".28"/><circle cx="28" cy="134" r="6.5" fill="#ff8fc7"/></svg></div>
     </div>
-    <span class="orbit-index">FLUTTER <i></i> C# <i></i> SYSTEMS</span>
+    <pre class="code" aria-hidden="true"><span class="c">// vyshnav.dart</span>
+<span class="k">final</span> dev = Developer(
+  name: <span class="s">'Vyshnav Aju'</span>,
+  stack: [<span class="s">'Flutter'</span>, <span class="s">'C#'</span>, <span class="s">'PHP'</span>],
+  openToWork: <span class="n">true</span>,
+);</pre>
   </div>
 </div>
 </header>
 
-<main id="main">
-<div class="edition-summary wrap" aria-label="Portfolio highlights">
-  <div><b>1K+</b><span>WZipChat downloads</span></div>
-  <div><b>05</b><span>Personal projects featured</span></div>
-  <div><b>2022</b><span>Started in software engineering</span></div>
-</div>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Flutter</span><em>&#10022;</em><span>Dart</span><em>&#10022;</em><span>C#</span><em>&#10022;</em><span>PHP</span><em>&#10022;</em><span>JavaScript</span><em>&#10022;</em><span>SQLite</span><em>&#10022;</em><span>Socket.IO</span><em>&#10022;</em><span>Firebase</span><em>&#10022;</em><span>REST APIs</span><em>&#10022;</em><span>JWT</span><em>&#10022;</em><span>OAuth 2.0</span><em>&#10022;</em><span>Biometrics</span><em>&#10022;</em><span>Healthcare IT</span><em>&#10022;</em><span>Machine integration</span><em>&#10022;</em><span>Flutter</span><em>&#10022;</em><span>Dart</span><em>&#10022;</em><span>C#</span><em>&#10022;</em><span>PHP</span><em>&#10022;</em><span>JavaScript</span><em>&#10022;</em><span>SQLite</span><em>&#10022;</em><span>Socket.IO</span><em>&#10022;</em><span>Firebase</span><em>&#10022;</em><span>REST APIs</span><em>&#10022;</em><span>JWT</span><em>&#10022;</em><span>OAuth 2.0</span><em>&#10022;</em><span>Biometrics</span><em>&#10022;</em><span>Healthcare IT</span><em>&#10022;</em><span>Machine integration</span><em>&#10022;</em></div></div>
 
-<section id="projects" class="portfolio-projects"><div class="wrap">
-  <div id="apps" class="edition-heading">
-    <div><span class="edition-kicker"><b>01</b> / INDEPENDENT PROJECTS</span><h2>Personal Works</h2></div>
-    <div class="edition-heading-side"><p>Android apps and tools I build and maintain through GitHub.</p><a class="more personal-repo-link" href="/github/">Browse the GitHub projects <span aria-hidden="true">↗</span></a></div>
-  </div>
-  <div class="project-showcase">
-    <article class="showcase-card project-interactive spot showcase-wzip" aria-labelledby="featured-wzipchat">
-      <div class="showcase-copy">
-        <span class="showcase-kicker">01 / PERSONAL ANDROID APP</span>
-        <h3 id="featured-wzipchat">WZipChat</h3>
-        <div class="project-badges"><span class="release-badge is-published">Published on Google Play</span><span class="download-badge">1K+ Downloads</span></div>
-        <p>I built an offline reader for WhatsApp exports. It lets users read old conversations, browse attachments, search messages, and save chats as PDFs.</p>
-        <a class="btn ghost" href="/wzipchat/">Explore WZipChat <span aria-hidden="true">&rarr;</span></a>
-        <div class="project-card-links"><a class="source-link" href="https://play.google.com/store/apps/details?id=com.wolfex161.wzipchat">Get it on Google Play</a><a class="source-link" href="https://github.com/Vyshnav161/Whatsapp_zip_reader">Source on GitHub</a></div>
-      </div>
-      <figure class="showcase-art"><img src="/wzipchat/play-media-preview.jpg" width="700" height="1050" loading="eager" decoding="async" alt="WZipChat’s Google Play screenshot showing photos, documents, and an audio clip in the Media tab."></figure>
-    </article>
-    <article class="showcase-card project-interactive spot showcase-wzip showcase-cutroom" aria-labelledby="featured-cutroom">
-      <div class="showcase-copy">
-        <span class="showcase-kicker">02 / PERSONAL ANDROID APP</span>
-        <h3 id="featured-cutroom">Vyra Cutroom</h3>
-        <div class="project-badges"><span class="release-badge">Release preview</span></div>
-        <p>An offline video and audio editor. Trim and merge clips, replace a soundtrack, or extract the audio without uploading your files.</p>
-        <a class="btn ghost" href="/vyra-cutroom/">Explore Vyra Cutroom <span aria-hidden="true">&rarr;</span></a>
-      </div>
-      <figure class="showcase-art"><img src="/vyra-cutroom/art/editor.webp" width="540" height="960" loading="eager" decoding="async" alt="Vyra Cutroom’s video editor showing a clip preview and trim controls."></figure>
-    </article>
-    <article class="showcase-card project-interactive spot showcase-pro" aria-labelledby="featured-wzipchat-pro">
-      <img class="showcase-pro-icon" src="/wzipchat-pro/art/icon.png" width="72" height="72" loading="eager" decoding="async" alt="">
-      <div class="showcase-copy">
-        <span class="showcase-kicker">03 / PERSONAL ANDROID APP</span>
-        <h3 id="featured-wzipchat-pro">WZipChat Pro</h3>
-        <div class="project-badges"><span class="release-badge">Release preview</span></div>
-        <p>A separate, ad-free chat reader with Normal and Glassy themes, message search, and PDF or TXT export.</p>
-      </div>
-      <a class="btn ghost" href="/wzipchat-pro/">Explore WZipChat Pro <span aria-hidden="true">&rarr;</span></a>
-    </article>
-    <article class="showcase-card project-interactive spot showcase-project showcase-revwatch" aria-labelledby="featured-revwatch">
-      <span class="showcase-project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.3 19a9 9 0 1 1 15.4 0H4.3Z"/><path d="M12 5v2m-6.4 3 1.8 1m9.2 0 1.8-1m-6.4 5 3-4"/><circle cx="12" cy="15" r="1.2"/></svg></span>
-      <div class="showcase-copy">
-        <span class="showcase-kicker">04 / VEHICLE DASHBOARD</span>
-        <h3 id="featured-revwatch">RevWatch</h3>
-        <div class="project-badges"><span class="release-badge">Personal build</span></div>
-        <p>A Flutter dashboard for reading RPM, speed, and other data a vehicle reports through a compatible Bluetooth OBD-II adapter. It supports custom gauges and alerts for readings such as high coolant temperature.</p>
-        <div class="chips"><span>Flutter</span><span>Bluetooth LE</span><span>OBD-II</span></div>
-        <details class="project-details"><summary>Project details</summary><p>Switch to a landscape dashboard with larger gauges, customize units and warning thresholds, and review alerts on the device. Available readings depend on the vehicle and adapter.</p></details>
-      </div>
-    </article>
-    <article class="showcase-card project-interactive spot showcase-project showcase-order" aria-labelledby="featured-order-closeout">
-      <span class="showcase-project-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-3-2-4 2-4-2-3 2V3Z"/><path d="M8.5 11.5 11 14l4.5-5"/></svg></span>
-      <div class="showcase-copy">
-        <span class="showcase-kicker">05 / OFFLINE ORDER BOARD</span>
-        <h3 id="featured-order-closeout">Order Closeout</h3>
-        <div class="project-badges"><span class="release-badge">Personal build</span></div>
-        <p>An offline order board for WhatsApp sellers. Turn selected messages into orders you confirm, track payments and fulfillment separately, and export the order list as a CSV.</p>
-        <div class="chips"><span>Flutter</span><span>On-device storage</span><span>CSV export</span></div>
-        <details class="project-details"><summary>Project details</summary><p>Import a chat export or create an order manually. Check which orders are unpaid or still need fulfillment, and confirm each payment yourself. There’s no bank connection or automatic payment matching.</p></details>
-      </div>
-    </article>
-  </div>
-  <div class="professional-projects" aria-labelledby="professional-projects-title">
-    <div class="edition-heading edition-subheading">
-      <div><span class="edition-kicker"><b>02</b> / HEALTHCARE</span><h3 id="professional-projects-title">Professional projects</h3></div>
-      <div class="edition-heading-side"><p>Healthcare software and integrations I worked on at HODO.</p></div>
-    </div>
-    <div class="professional-grid">
-      <article class="professional-card project-interactive spot pro-lab">
-        <span class="professional-kicker">01 / MEDICAL DEVICE INTEGRATION</span>
-        <h4>LabService</h4>
-        <p>A C# service that reads data from medical devices and sends it to the hospital’s electronic medical record system.</p>
-        <div class="chips"><span>C#</span><span>.NET</span><span>Serial communication</span></div>
-      </article>
-      <article class="professional-card project-interactive spot pro-tasheel">
-        <span class="professional-kicker">02 / HOME HEALTHCARE · BAHRAIN</span>
-        <h4>Tasheel Healthcare</h4>
-        <p>A home lab booking app with price comparisons, family profiles, and live order tracking in English and Arabic. A companion app helps phlebotomists and riders manage appointments from sample collection through delivery.</p>
-        <div class="chips"><span>Flutter</span><span>Socket.IO</span><span>Tap Payments</span><span>RTL</span></div>
-      </article>
-      <article class="professional-card project-interactive spot pro-doc">
-        <span class="professional-kicker">03 / CLINICAL WORKFLOWS</span>
-        <h4>Doczapp: Doctor EMR App</h4>
-        <p>A doctor-facing app for clinical charting and prescriptions, with role-based consultations, biometric locking, QR-code server pairing, and offline caching.</p>
-        <div class="chips"><span>Flutter</span><span>REST APIs</span><span>JWT</span><span>SQLite</span></div>
-      </article>
-      <article class="professional-card project-interactive spot pro-patient">
-        <span class="professional-kicker">04 / PATIENT APPOINTMENTS</span>
-        <h4>Patient App and Famedico</h4>
-        <p>Streamlined appointment booking in the Patient App and added home appointment services through packages in Famedico.</p>
-        <div class="chips"><span>Flutter</span><span>Mobile UI/UX</span><span>API integration</span></div>
-      </article>
-    </div>
+<main>
+<section class="tight"><div class="wrap">
+  <div class="stats reveal">
+    <div class="stat"><b data-since="2022-07" data-suffix="+">4+</b><span>Years in software</span></div>
+    <div class="stat"><b data-count="5" data-suffix="+">5+</b><span>Projects</span></div>
+    <div class="stat"><b data-count="2">2</b><span>Store channels shipped to</span></div>
+    <div class="stat"><b data-count="5">5</b><span>Programming languages</span></div>
   </div>
 </div></section>
 
 <section id="about"><div class="wrap">
-  <div class="edition-heading"><div><span class="edition-kicker"><b>03</b> / PROFILE</span><h2>About me</h2></div><div class="edition-heading-side"><p>Software that connects people, devices and data.</p></div></div>
-  <div class="bento edition-about">
-    <div class="b b-bio spot"><h3>From the screen to the system</h3>
+  <div class="reveal"><span class="eyebrow">About</span><h2 class="split">Software that connects people, devices and data.</h2></div>
+  <div class="bento" style="margin-top:30px">
+    <div class="b b-bio spot gb reveal"><span class="deco">&lt;/&gt;</span>
       <p>I'm a software engineer with strong expertise in mobile development with Flutter (Dart) and in desktop and system applications with C#, including medical machine software integration. I also work with PHP for web development. I care about user-centric interfaces and about bridging software with hardware, and I use AI tools like Kiro, through careful prompting, to speed up my engineering workflow. I enjoy collaborating, solving hard problems, and contributing to projects with a real-world impact.</p>
     </div>
-    <div class="b b-glance spot">
-      <h3>At a glance</h3>
+    <div class="b b-glance spot reveal" style="--d:.1s">
+      <span class="eyebrow">At a glance</span>
       <dl><div><dt>Role</dt><dd>Engineer- Flutter apps and machine integration</dd></div><div><dt>Company</dt><dd>HODO Medical Informatic Solutions Pvt. Ltd.</dd></div><div><dt>Based in</dt><dd>Trivandrum, Kerala, India</dd></div><div><dt>Education</dt><dd>B.Tech, Electronics and Communication (KTU - 2022)</dd></div></dl>
       <div class="glinks"><a class="more" href="https://www.linkedin.com/in/vyshnav-aju-5790a51a9">LinkedIn &rarr;</a><a class="more" href="https://github.com/Vyshnav161">GitHub &rarr;</a><a class="more" href="mailto:vyshnav.897462@gmail.com">Email &rarr;</a></div>
     </div>
@@ -173,16 +91,75 @@
 </div></section>
 
 <section id="skills"><div class="wrap">
-  <div class="edition-heading"><div><span class="edition-kicker"><b>04</b> / TOOLKIT</span><h2>What I work with</h2></div></div>
-  <div class="skills edition-skills"><div class="card spot edition-skill"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div><h4>Languages and core</h4><div class="chips"><span>Dart</span><span>C#</span><span>PHP</span><span>JavaScript (ES6+)</span><span>SQL</span><span>HTML5</span><span>CSS3</span></div></div><div class="card spot edition-skill"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></div><h4>Frameworks and APIs</h4><div class="chips"><span>Flutter (iOS and Android)</span><span>Android SDK</span><span>RESTful web APIs</span><span>API integration</span></div></div><div class="card spot edition-skill"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div><h4>Databases and sockets</h4><div class="chips"><span>SQLite (offline caching)</span><span>Socket.IO</span><span>Firebase</span><span>PostgreSQL</span></div></div><div class="card spot edition-skill"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h4>Security and payments</h4><div class="chips"><span>JWT session management</span><span>OAuth 2.0</span><span>Native biometrics</span><span>Tap Payments</span></div></div><div class="card spot edition-skill"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h4>Tools and AI platforms</h4><div class="chips"><span>AI prompting (Kiro)</span><span>Git</span><span>GitHub</span><span>Postman</span><span>Android Studio</span><span>VS Code</span><span>App Store and Play Store deployment</span></div></div><div class="card spot edition-skill"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></div><h4>Core competencies</h4><div class="chips"><span>Medical machine integration</span><span>Hardware-software interfacing</span><span>Local file parsing</span><span>RTL localization</span></div></div></div>
+  <div class="reveal"><span class="eyebrow">Skills</span><h2 class="split">What I work with</h2></div>
+  <div class="skills" style="margin-top:30px"><div class="card spot tilt reveal" style="--d:0.00s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div><h4>Languages and core</h4><div class="chips"><span>Dart</span><span>C#</span><span>PHP</span><span>JavaScript (ES6+)</span><span>SQL</span><span>HTML5</span><span>CSS3</span></div></div><div class="card spot tilt reveal" style="--d:0.06s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></div><h4>Frameworks and APIs</h4><div class="chips"><span>Flutter (iOS and Android)</span><span>Android SDK</span><span>RESTful web APIs</span><span>API integration</span></div></div><div class="card spot tilt reveal" style="--d:0.12s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div><h4>Databases and sockets</h4><div class="chips"><span>SQLite (offline caching)</span><span>Socket.IO</span><span>Firebase</span><span>PostgreSQL</span></div></div><div class="card spot tilt reveal" style="--d:0.18s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h4>Security and payments</h4><div class="chips"><span>JWT session management</span><span>OAuth 2.0</span><span>Native biometrics</span><span>Tap Payments</span></div></div><div class="card spot tilt reveal" style="--d:0.24s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h4>Tools and AI platforms</h4><div class="chips"><span>AI prompting (Kiro)</span><span>Git</span><span>GitHub</span><span>Postman</span><span>Android Studio</span><span>VS Code</span><span>App Store and Play Store deployment</span></div></div><div class="card spot tilt reveal" style="--d:0.30s"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></div><h4>Core competencies</h4><div class="chips"><span>Medical machine integration</span><span>Hardware-software interfacing</span><span>Local file parsing</span><span>RTL localization</span></div></div></div>
 </div></section>
 
+<section id="projects"><div class="wrap">
+  <div class="reveal"><span class="eyebrow">Projects</span><h2 class="split">Work I'm proud of</h2></div>
+  <p class="sub reveal" style="--d:.1s">From my job and from personal projects. Keep scrolling, the cards stack.</p>
+  <div class="stack">
+  <article class="pcard spot" style="--i:0">
+    <div class="pc-body"><span class="pnum">01 &nbsp;/&nbsp; Personal project / 1K+ Downloads On Google Play</span><h3>WZipChat</h3><p>Parses and displays WhatsApp chat exports, including chats, media and voice notes.</p><div class="chips"><span>Flutter</span><span>Dart</span><span>File I/O streams</span><span>RegEx</span><span>Local media rendering</span></div><a class="more" href="/wzipchat/">View the app page &rarr;</a></div>
+    <div class="pv v1"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 21 12z"/></svg><span class="big">01</span></div>
+  </article>
+  <article class="pcard spot" style="--i:2">
+    <div class="pc-body"><span class="pnum">02 &nbsp;/&nbsp; Mobile applications / Healthcare, Bahrain</span><h3>Tasheel Healthcare <small style="font-weight:500;color:var(--muted);font-size:.55em">Customer app and Phlebotomist/Rider app</small></h3><p>Home laboratory booking with multi-lab price comparison, family profiles and real-time order tracking, in English and Arabic with full right-to-left support. A companion app gives phlebotomists and riders their assigned appointments, from home sample collection to delivery.</p><div class="chips"><span>Flutter</span><span>Dart</span><span>SQLite</span><span>Socket.IO</span><span>Google Maps API</span><span>Tap Payments</span><span>REST APIs</span><span>Firebase</span><span>OAuth 2.0</span><span>RTL</span></div></div>
+    <div class="pv v3"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span class="big">03</span></div>
+  </article>
+  <article class="pcard spot" style="--i:1">
+    <div class="pc-body"><span class="pnum">03 &nbsp;/&nbsp; Mobile application / Healthcare IT</span><h3>Doczapp : Doctor EMR App</h3><p>The flagship app healthcare professionals use for end-to-end clinical charting and prescription management. Built around a multi-role consultation system, JWT sign-in with native biometric lock, QR-code server pairing, and offline-first SQLite caching.</p><div class="chips"><span>Flutter</span><span>Dart</span><span>REST APIs</span><span>JWT</span><span>SQLite</span><span>Native biometrics</span><span>QR pairing</span></div></div>
+    <div class="pv v2"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg><span class="big">02</span></div>
+  </article>
+  <article class="pcard spot" style="--i:3">
+    <div class="pc-body"><span class="pnum">04 &nbsp;/&nbsp; Mobile application development</span><h3>Patient App and Famedico enhancements</h3><p>Streamlined appointment booking in the Patient App and added home appointment services through packages in Famedico.</p><div class="chips"><span>Flutter</span><span>Dart</span><span>Mobile UI/UX</span><span>API integration</span></div></div>
+    <div class="pv v4"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span class="big">04</span></div>
+  </article>
+  <article class="pcard spot" style="--i:4">
+    <div class="pc-body"><span class="pnum">05 &nbsp;/&nbsp; Software integration / Healthcare</span><h3>Machine integration (LabService)</h3><p>C# LabService software that interfaces with medical machines and sends their data directly to the main EMR system.</p><div class="chips"><span>C#</span><span>.NET</span><span>Serial communication</span><span>HL7/ASTM (conceptual)</span></div></div>
+    <div class="pv v5"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg><span class="big">05</span></div>
+  </article>
+  <article class="pcard spot" style="--i:5">
+    <div class="pc-body"><span class="pnum">06 &nbsp;/&nbsp; Personal build / Vehicle dashboard</span><h3>RevWatch</h3><p>A Flutter dashboard for reading RPM, speed, and other data a vehicle reports through a compatible Bluetooth OBD-II adapter, with custom gauges and alerts.</p><div class="chips"><span>Flutter</span><span>Bluetooth LE</span><span>OBD-II</span></div></div>
+    <div class="pv v2"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><span class="big">06</span></div>
+  </article>
+  <article class="pcard spot" style="--i:6">
+    <div class="pc-body"><span class="pnum">07 &nbsp;/&nbsp; Personal build / Offline order board</span><h3>Order Closeout</h3><p>An offline order board for WhatsApp sellers. Turn selected messages into orders you confirm, track payments and fulfillment separately, and export the list as a CSV.</p><div class="chips"><span>Flutter</span><span>On-device storage</span><span>CSV export</span></div></div>
+    <div class="pv v3"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><span class="big">07</span></div>
+  </article>
+  </div>
+</div></section>
 
+<section id="apps"><div class="wrap">
+  <div class="reveal"><span class="eyebrow">Apps</span><h2 class="split">Published apps and upcoming releases</h2></div>
+  <p class="sub reveal" style="--d:.1s">Independent Android apps by Vyra Technologies.</p>
+  <div class="featured spot gb reveal" style="--d:.15s">
+    <img class="appicon" src="/wzipchat/app-icon.webp" alt="WZipChat app icon" width="132" height="132">
+    <div>
+      <h3>WZipChat</h3>
+      <span class="tag">Android</span><span class="tag">Works offline</span><span class="tag">Free</span><span class="tag">1K+ Downloads</span>
+      <p>Open a WhatsApp chat export on Android and read it like a normal chat. Browse media, search, and save as PDF. Chats stay on your device.</p>
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.wolfex161.wzipchat">Get it on Google Play</a>
+      <a class="btn ghost" href="/wzipchat/">About the app</a>
+    </div>
+  </div>
+  <div class="featured spot gb reveal" style="--d:.3s;margin-top:22px">
+    <img class="appicon" src="/vyra-cutroom/art/icon.png" alt="Vyra Cutroom app icon" width="132" height="132" loading="lazy">
+    <div>
+      <h3>Vyra Cutroom</h3>
+      <span class="tag">Android</span><span class="tag">Offline</span><span class="tag">Ad-free</span>
+      <p>Trim and merge videos, replace a soundtrack, extract audio, and boost volume. Everything runs on your device.</p>
+      <a class="btn primary" href="/vyra-cutroom/">About Vyra Cutroom</a>
+      <a class="btn ghost" href="/vyra-cutroom/privacy.html">Privacy policy</a>
+    </div>
+  </div>
+</div></section>
 
 <section id="experience"><div class="wrap">
-  <div class="edition-heading"><div><span class="edition-kicker"><b>05</b> / WORK &amp; STUDY</span><h2>Experience</h2></div></div>
-  <div class="timeline edition-experience">
-    <div class="tl edition-role-card"><div class="card spot">
+  <div class="reveal"><span class="eyebrow">Experience</span><h2 class="split">Where I've worked and studied</h2></div>
+  <div class="timeline" id="timeline" style="margin-top:34px">
+    <div class="fill" id="fill"></div>
+    <div class="tl reveal"><div class="card spot">
       <h4>Engineer (Flutter Apps and Machine Integration)</h4>
       <span class="when">HODO Medical Informatic Solutions Pvt. Ltd. &middot; Technopark, Trivandrum &middot; July 2022 to present</span>
       <ul>
@@ -195,11 +172,11 @@
         <li>Career path: PHP web development from July 2022, C# medical machine integration from November 2022, Flutter apps from July 2024.</li>
       </ul>
     </div></div>
-    <div class="tl"><div class="card spot">
+    <div class="tl reveal" style="--d:.1s"><div class="card spot">
       <h4>B.Tech, Electronics and Communication</h4>
       <span class="when">Younus College of Engineering and Technology, Pallimukku, Kollam &middot; 2018 to 2022</span>
     </div></div>
-    <div class="tl"><div class="card spot">
+    <div class="tl reveal" style="--d:.15s"><div class="card spot">
       <h4>Certifications</h4>
       <span class="when">Udemy</span>
       <ul>
@@ -211,30 +188,24 @@
 </div></section>
 
 <section id="contact"><div class="wrap">
-  <div class="cta edition-contact">
-    <div>
-      <span class="edition-kicker"><b>06</b> / CONTACT</span>
-      <h2>Let’s build something useful.</h2>
-      <p class="sub">Have an app or an integration in mind? Tell me what you’re working on.</p>
-    </div>
-    <div class="edition-contact-links">
-      <a class="btn primary" href="mailto:vyshnav.897462@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-      <button class="btn ghost" type="button" data-copy="vyshnav.897462@gmail.com">Copy email</button>
-      <a class="btn ghost" href="https://www.linkedin.com/in/vyshnav-aju-5790a51a9">LinkedIn <span aria-hidden="true">↗</span></a>
-      <a class="btn ghost" href="https://github.com/Vyshnav161">GitHub <span aria-hidden="true">↗</span></a>
-    </div>
+  <div class="cta reveal">
+    <span class="eyebrow">Contact</span>
+    <h2 class="split">Let's build something together.</h2>
+    <p class="sub">I'm open to new projects, ideas and opportunities to be part of your vision.</p>
+    <a class="btn primary" href="mailto:vyshnav.897462@gmail.com">vyshnav.897462@gmail.com</a>
+    <button class="btn ghost" type="button" data-copy="vyshnav.897462@gmail.com">Copy email</button>
+    <a class="btn ghost" href="https://www.linkedin.com/in/vyshnav-aju-5790a51a9">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/Vyshnav161">GitHub</a>
   </div>
 </div></section>
 </main>
 
-<footer class="edition-footer"><div class="wrap">
-  <div class="edition-footer-top">
+<footer><div class="wrap">
   <a class="fbrand" href="/"><img src="/icon-192.png" alt="" width="34" height="34"><span><b>Vyra Technologies</b></span></a>
-  <div class="edition-footer-links"><a href="/wzipchat/">WZipChat</a>
+  <a href="/wzipchat/">WZipChat</a>
   <a href="/wzipchat-pro/">WZipChat Pro</a>
   <a href="/vyra-cutroom/">Vyra Cutroom</a>
-  <a href="https://github.com/Vyshnav161/Whatsapp_zip_reader">WZipChat on GitHub</a></div>
-  </div>
+  <a href="https://github.com/Vyshnav161/Whatsapp_zip_reader">WZipChat on GitHub</a>
   <div class="footer-note">
     <span>WZipChat is not affiliated with or endorsed by WhatsApp or Meta.</span>
     <a class="footer-pit-pass" href="/apex-after-dark/" aria-label="Play Apex After Dark">
