@@ -498,3 +498,35 @@ html{scroll-padding-top:var(--portfolio-nav-clearance,90px)}
 .release-badge.is-published{color:#b4f3da;background:#19423980;border-color:#72d8ad80}
 .project-card-links{display:flex;align-items:flex-start;gap:0 10px;flex-wrap:wrap;margin-top:2px}
 .showcase-project .project-badges,.showcase-pro .project-badges{margin-bottom:7px}
+/* Frosted project cards with the portfolio's pointer spotlight. */
+.portfolio-projects .project-interactive{
+  --project-tint:rgba(167,139,250,.18);
+  --project-back:rgba(20,14,39,.7);
+  position:relative;isolation:isolate;
+  background:linear-gradient(140deg,var(--project-tint),transparent 64%),var(--project-back);
+  -webkit-backdrop-filter:blur(14px) saturate(132%);
+  backdrop-filter:blur(14px) saturate(132%);
+  box-shadow:0 14px 42px #0a061b57,inset 0 1px 0 #ffffff20;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.portfolio-projects .project-interactive.showcase-cutroom,.portfolio-projects .showcase-revwatch{--project-tint:rgba(92,200,255,.18)}
+.portfolio-projects .showcase-order,.portfolio-projects .professional-card.pro-tasheel{--project-tint:rgba(255,143,199,.15)}
+.portfolio-projects .professional-card.pro-doc{--project-tint:rgba(92,200,255,.15)}
+.portfolio-projects .project-interactive::before{z-index:-1;background:radial-gradient(280px circle at var(--mx) var(--my),rgba(183,151,255,.28),rgba(106,180,255,.08) 49%,transparent 74%)}
+.portfolio-projects .project-interactive:focus-within{border-color:#a78bfaab;box-shadow:0 17px 50px #0a061b77,inset 0 1px 0 #ffffff36}
+@media(hover:hover) and (pointer:fine){
+  .portfolio-projects .project-interactive:hover{transform:translateY(-3px);border-color:#a78bfaab;box-shadow:0 19px 53px #0a061b97,inset 0 1px 0 #ffffff36}
+}
+.project-details{margin-top:13px}
+.project-details summary{
+  display:flex;align-items:center;gap:9px;width:fit-content;min-height:40px;cursor:pointer;list-style:none;
+  color:#f0e5ff;background:#b99cf31c;border:1px solid #b99cf35c;border-radius:999px;
+  font-size:.83rem;font-weight:750;padding:5px 12px;transition:background .2s,border-color .2s
+}
+.project-details summary::-webkit-details-marker{display:none}
+.project-details summary::after{content:"+";line-height:1;font-size:1rem;color:#ddc3ff}
+.project-details[open] summary::after{content:"−"}
+.project-details[open] summary,.project-details summary:hover{background:#b99cf333;border-color:#b99cf3a8}
+.portfolio-home .project-details summary:focus-visible{outline:2px solid var(--a3);outline-offset:3px}
+.project-details p{margin:10px 0 0;font-size:.9rem;line-height:1.55}
+@media(prefers-reduced-motion:reduce){.portfolio-projects .project-interactive:hover{transform:none}}
