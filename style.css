@@ -265,6 +265,10 @@ details.faq p{margin:12px 0 0;color:var(--muted);font-size:.96rem}
 footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.88rem;position:relative;z-index:1}
 footer a{margin-right:20px;transition:.2s}
 footer a:hover{color:var(--a1)}
+footer .footer-note{margin-top:12px;display:flex;align-items:center;gap:5px}
+footer .footer-pit-pass{display:inline-grid;place-items:center;flex:0 0 44px;min-height:44px;margin:0;color:var(--muted);border-radius:8px}
+footer .footer-pit-pass:hover,footer .footer-pit-pass:focus-visible{color:var(--a1);background:var(--glass)}
+footer .footer-pit-pass:focus-visible{outline:2px solid var(--a1);outline-offset:2px}
 #top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(18,12,38,.85);backdrop-filter:blur(8px);color:var(--text);cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:150;font-size:1.1rem}
 #top.show{opacity:1;pointer-events:auto}
 #top:hover{border-color:var(--a1);color:var(--a1);transform:translateY(-3px)}
