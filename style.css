@@ -411,8 +411,6 @@ nav.static a.active{background:linear-gradient(135deg,rgba(255,143,199,.34),rgba
 .portfolio-actions .btn{min-height:46px;margin:0;justify-content:center;padding:10px 17px}
 .portfolio-home .portfolio-actions .btn.primary{animation:none}
 .portfolio-home a:focus-visible,.portfolio-home button:focus-visible{outline:2px solid var(--a3);outline-offset:3px}
-.portfolio-home #apps .featured .appicon{animation:none;margin:0}
-.portfolio-home #apps .featured h3{line-height:1.16}
 .project-showcase{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:17px}
 .showcase-card{min-width:0;position:relative;border-radius:26px;border:1px solid rgba(184,157,255,.29);padding:clamp(20px,3vw,32px);background:#1d1536;overflow:hidden}
 .showcase-card h3{margin:8px 0 12px;font-size:clamp(1.75rem,3.5vw,2.55rem);letter-spacing:-.04em;line-height:1.05}
@@ -436,8 +434,6 @@ nav.static a.active{background:linear-gradient(135deg,rgba(255,143,199,.34),rgba
   .portfolio-home .hero .ring,.portfolio-home .hero .ring i,.portfolio-home .marquee .track{animation-play-state:paused}
   .portfolio-home .gb::after{animation:none}
   .portfolio-home .spot::before{display:none}
-  .portfolio-home #apps .featured .appicon{width:82px;height:82px;border-radius:21px}
-  .portfolio-home #apps .featured{gap:18px}
 }
 @media(max-width:400px){
   .hero-statement{font-size:clamp(2rem,8.9vw,2.35rem)}
@@ -496,3 +492,9 @@ html{scroll-padding-top:var(--portfolio-nav-clearance,90px)}
 .showcase-project-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:13px;background:#3351774f;border:1px solid #6aaeeb62;color:#b2deff}
 .showcase-order .showcase-project-icon{background:#75478954;border-color:#c58be365;color:#f2c7ff}
 @media(max-width:420px){.showcase-project{gap:10px}.showcase-project-icon{width:40px;height:40px}}
+/* Release status and useful links live on the project cards. */
+.project-badges{display:flex;align-items:center;flex-wrap:wrap;gap:5px 7px;margin:0 0 8px}
+.release-badge{display:inline-block;color:#e9d9ff;background:#33274b;border:1px solid #a78bfa6b;border-radius:999px;padding:3px 9px;font-size:.74rem;font-weight:750;line-height:1.65}
+.release-badge.is-published{color:#b4f3da;background:#19423980;border-color:#72d8ad80}
+.project-card-links{display:flex;align-items:flex-start;gap:0 10px;flex-wrap:wrap;margin-top:2px}
+.showcase-project .project-badges,.showcase-pro .project-badges{margin-bottom:7px}

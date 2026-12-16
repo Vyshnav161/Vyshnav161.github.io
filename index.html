@@ -29,7 +29,6 @@
   <a href="#projects">Projects</a>
   <a href="#about">About</a>
   <a href="#skills">Skills</a>
-  <a href="#apps">Apps</a>
   <a href="#experience">Experience</a>
   <a href="/github/">GitHub</a>
   <a href="#contact">Contact</a>
@@ -73,7 +72,7 @@
 </div></section>
 
 <section id="projects" class="portfolio-projects"><div class="wrap">
-  <div><span class="eyebrow">Projects</span><h2>Personal Works</h2></div>
+  <div id="apps"><span class="eyebrow">Projects</span><h2>Personal Works</h2></div>
   <p class="sub">Personal projects I build and maintain through GitHub.</p>
   <a class="more personal-repo-link" href="/github/">Browse more projects on GitHub <span aria-hidden="true">&rarr;</span></a>
   <div class="project-showcase">
@@ -81,10 +80,10 @@
       <div class="showcase-copy">
         <span class="showcase-kicker">01 / PERSONAL ANDROID APP</span>
         <h3 id="featured-wzipchat">WZipChat</h3>
-        <span class="download-badge">1K+ Downloads</span>
+        <div class="project-badges"><span class="release-badge is-published">Published on Google Play</span><span class="download-badge">1K+ Downloads</span></div>
         <p>I built an offline reader for WhatsApp exports. It lets users read old conversations, browse attachments, search messages, and save chats as PDFs.</p>
         <a class="btn ghost" href="/wzipchat/">Explore WZipChat <span aria-hidden="true">&rarr;</span></a>
-        <a class="source-link" href="https://github.com/Vyshnav161/Whatsapp_zip_reader">Source on GitHub</a>
+        <div class="project-card-links"><a class="source-link" href="https://play.google.com/store/apps/details?id=com.wolfex161.wzipchat">Get it on Google Play</a><a class="source-link" href="https://github.com/Vyshnav161/Whatsapp_zip_reader">Source on GitHub</a></div>
       </div>
       <figure class="showcase-art"><img src="/wzipchat/play-media-preview.jpg" width="700" height="1050" loading="lazy" decoding="async" alt="WZipChat’s Google Play screenshot showing photos, documents, and an audio clip in the Media tab."></figure>
     </article>
@@ -92,6 +91,7 @@
       <div class="showcase-copy">
         <span class="showcase-kicker">02 / PERSONAL ANDROID APP</span>
         <h3 id="featured-cutroom">Vyra Cutroom</h3>
+        <div class="project-badges"><span class="release-badge">Release preview</span></div>
         <p>An offline video and audio editor. Trim and merge clips, replace a soundtrack, or extract the audio without uploading your files.</p>
         <a class="btn ghost" href="/vyra-cutroom/">Explore Vyra Cutroom <span aria-hidden="true">&rarr;</span></a>
       </div>
@@ -102,6 +102,7 @@
       <div class="showcase-copy">
         <span class="showcase-kicker">03 / PERSONAL ANDROID APP</span>
         <h3 id="featured-wzipchat-pro">WZipChat Pro</h3>
+        <div class="project-badges"><span class="release-badge">Release preview</span></div>
         <p>A separate, ad-free chat reader with Normal and Glassy themes, message search, and PDF or TXT export.</p>
       </div>
       <a class="btn ghost" href="/wzipchat-pro/">Explore WZipChat Pro <span aria-hidden="true">&rarr;</span></a>
@@ -111,6 +112,7 @@
       <div class="showcase-copy">
         <span class="showcase-kicker">04 / VEHICLE DASHBOARD</span>
         <h3 id="featured-revwatch">RevWatch</h3>
+        <div class="project-badges"><span class="release-badge">Personal build</span></div>
         <p>A Flutter dashboard for reading RPM, speed, and other data a vehicle reports through a compatible Bluetooth OBD-II adapter. It supports custom gauges and alerts for readings such as high coolant temperature.</p>
         <div class="chips"><span>Flutter</span><span>Bluetooth LE</span><span>OBD-II</span></div>
       </div>
@@ -120,6 +122,7 @@
       <div class="showcase-copy">
         <span class="showcase-kicker">05 / OFFLINE ORDER BOARD</span>
         <h3 id="featured-order-closeout">Order Closeout</h3>
+        <div class="project-badges"><span class="release-badge">Personal build</span></div>
         <p>An offline order board for WhatsApp sellers. Turn selected messages into orders you confirm, track payments and fulfillment separately, and export the order list as a CSV.</p>
         <div class="chips"><span>Flutter</span><span>On-device storage</span><span>CSV export</span></div>
       </div>
@@ -177,39 +180,6 @@
 </div></section>
 
 
-
-<section id="apps"><div class="wrap">
-  <div class="reveal"><span class="eyebrow">Apps</span><h2 class="split">Published apps and upcoming releases</h2></div>
-  <p class="sub reveal" style="--d:.1s">Independent Android apps by Vyra Technologies.</p>
-  <div class="featured spot gb reveal" style="--d:.15s">
-    <img class="appicon" src="/wzipchat/app-icon.webp" alt="WZipChat app icon" width="132" height="132">
-    <div>
-      <h3>WZipChat</h3>
-      <span class="tag">Android</span><span class="tag">Works offline</span><span class="tag">Free</span><span class="tag">1K+ Downloads</span>
-      <p>Open a WhatsApp chat export on Android and read it like a normal chat. Browse media, search, and save as PDF. Chats stay on your device.</p>
-      <div class="portfolio-actions"><a class="btn primary" href="/wzipchat/" aria-label="About WZipChat">About the app</a><a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.wolfex161.wzipchat">Get it on Google Play</a></div>
-    </div>
-  </div>
-
-  <div class="featured spot gb reveal" style="--d:.25s;margin-top:22px">
-    <img class="appicon" src="/wzipchat-pro/art/icon.png" alt="WZipChat Pro app icon" width="132" height="132" loading="lazy">
-    <div>
-      <h3>WZipChat Pro</h3>
-      <span class="tag">Android</span><span class="tag">Offline</span><span class="tag">In preparation</span>
-      <p>A separate, ad-free reader for exported chats with Normal and Glassy themes, message search, and PDF or TXT export.</p>
-      <div class="portfolio-actions"><a class="btn primary" href="/wzipchat-pro/" aria-label="About WZipChat Pro">About the app</a><a class="btn ghost" href="/wzipchat-pro/privacy.html" aria-label="WZipChat Pro privacy policy">Privacy policy</a></div>
-    </div>
-  </div>
-  <div class="featured spot gb reveal" style="--d:.3s;margin-top:22px">
-    <img class="appicon" src="/vyra-cutroom/art/icon.png" alt="Vyra Cutroom app icon" width="132" height="132" loading="lazy">
-    <div>
-      <h3>Vyra Cutroom</h3>
-      <span class="tag">Android</span><span class="tag">Offline</span><span class="tag">Ad-free</span>
-      <p>Trim and merge videos, replace a soundtrack, extract audio, and boost volume. Everything runs on your device.</p>
-      <div class="portfolio-actions"><a class="btn primary" href="/vyra-cutroom/" aria-label="About Vyra Cutroom">About the app</a><a class="btn ghost" href="/vyra-cutroom/privacy.html" aria-label="Vyra Cutroom privacy policy">Privacy policy</a></div>
-    </div>
-  </div>
-</div></section>
 
 <section id="experience"><div class="wrap">
   <div class="reveal"><span class="eyebrow">Experience</span><h2 class="split">Where I've worked and studied</h2></div>
