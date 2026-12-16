@@ -397,3 +397,24 @@ nav.static a.active{background:linear-gradient(135deg,rgba(255,143,199,.34),rgba
 .gh-stat{font-size:.8rem;color:var(--muted)}
 .gh-card .more{margin-top:14px}
 .gh-msg{color:var(--muted);grid-column:1/-1}
+/* Project card extras: release badges, links, expandable details, app artwork. */
+.project-badges{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:0 0 12px}
+.release-badge,.download-badge{display:inline-block;color:#e9d9ff;background:rgba(167,139,250,.16);border:1px solid rgba(167,139,250,.42);border-radius:999px;padding:3px 11px;font-size:.74rem;font-weight:750;line-height:1.65}
+.release-badge.is-published{color:#b4f3da;background:rgba(80,220,150,.13);border-color:rgba(114,216,173,.5)}
+.download-badge{color:#ffd1ea;background:rgba(255,143,199,.14);border-color:rgba(255,143,199,.42)}
+.project-card-links{display:flex;flex-wrap:wrap;gap:0 18px}
+.project-card-links .more{margin-top:14px}
+.personal-repo-link{margin:0 0 26px}
+.project-details{margin-top:16px}
+.project-details summary{display:flex;align-items:center;gap:9px;width:fit-content;min-height:40px;cursor:pointer;list-style:none;color:#f0e5ff;background:rgba(167,139,250,.12);border:1px solid rgba(167,139,250,.38);border-radius:999px;font-size:.83rem;font-weight:750;padding:5px 14px;transition:background .2s,border-color .2s}
+.project-details summary::-webkit-details-marker{display:none}
+.project-details summary::after{content:"+";line-height:1;font-size:1rem;color:var(--a1)}
+.project-details[open] summary::after{content:"−"}
+.project-details[open] summary,.project-details summary:hover{background:rgba(167,139,250,.24);border-color:rgba(255,143,199,.6)}
+.project-details summary:focus-visible{outline:2px solid var(--a3);outline-offset:3px}
+.project-details p{margin:10px 0 0;font-size:.92rem;line-height:1.55}
+.pv .pv-shot{position:relative;z-index:1;width:auto;height:84%;max-height:300px;border-radius:18px;border:1px solid rgba(255,255,255,.35);box-shadow:0 22px 50px rgba(0,0,0,.45);transform:rotate(-4deg);animation:bob3 6s ease-in-out infinite}
+.pv .pv-icon{position:relative;z-index:1;width:42%;max-width:140px;height:auto;border-radius:30px;box-shadow:0 22px 60px rgba(0,0,0,.5);animation:bob3 6s ease-in-out infinite}
+.b-bio h3{position:relative;margin:0 0 12px;font-size:1.35rem}
+@media(max-width:900px){.pv .pv-shot{height:auto;width:44%;max-height:none;margin:18px 0}}
+@media(prefers-reduced-motion:reduce){.pv .pv-shot,.pv .pv-icon{animation:none}}
