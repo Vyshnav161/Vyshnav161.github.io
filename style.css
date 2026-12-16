@@ -488,3 +488,11 @@ html{scroll-padding-top:var(--portfolio-nav-clearance,90px)}
 @media(max-height:460px) and (orientation:landscape){
   .portfolio-home>.portfolio-nav{top:calc(var(--portfolio-viewport-top,0px) + max(12px,env(safe-area-inset-top,0px)))}
 }
+/* Personal concepts with private source and no public download. */
+.showcase-project{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-content:start;padding:clamp(18px,2.5vw,27px)}
+.showcase-project h3{font-size:clamp(1.45rem,2.8vw,1.95rem);margin:5px 0 7px}
+.showcase-project p{margin:0}
+.showcase-project .chips{margin-top:13px}
+.showcase-project-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:13px;background:#3351774f;border:1px solid #6aaeeb62;color:#b2deff}
+.showcase-order .showcase-project-icon{background:#75478954;border-color:#c58be365;color:#f2c7ff}
+@media(max-width:420px){.showcase-project{gap:10px}.showcase-project-icon{width:40px;height:40px}}
