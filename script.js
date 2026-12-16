@@ -49,7 +49,7 @@
   if(topBtn)topBtn.onclick=function(){scrollTo({top:0,behavior:reduce?'auto':'smooth'})};
 
   /* stacked project cards */
-  var cards=$$('.pcard');
+  var cards=$$('.stack:not(.pgrid) .pcard');
   function stack(){
     if(!cards.length)return;
     if(innerWidth<=900){cards.forEach(function(c){c.style.transform='';c.style.setProperty('--cover',0)});return}
