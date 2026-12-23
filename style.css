@@ -439,3 +439,16 @@ nav.static a.active{background:linear-gradient(135deg,rgba(255,143,199,.34),rgba
 .pgrid .pcard:last-child:nth-child(odd){grid-template-rows:auto}
 .pgrid .pcard:last-child:nth-child(odd) .pv{height:auto}
 @media(max-width:820px){.pgrid .pcard:last-child:nth-child(odd){grid-template-rows:220px 1fr}.pgrid .pcard:last-child:nth-child(odd) .pv{height:220px}}
+
+/* Studio-first homepage; existing starfield, orbit and glass effects are preserved. */
+.brand-home .hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.brand-home .brand-vyra{font-size:clamp(4rem,10vw,7.4rem)}
+.brand-home .brand-technologies{font-size:clamp(2.35rem,5.5vw,5.05rem);letter-spacing:-.05em;color:var(--text)}
+.brand-home .hero-copy{min-width:0}
+.brand-home .hero-copy .line.role{min-height:1.5em}
+.arcade-feature{overflow:hidden;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:stretch;gap:0;border-radius:28px;background:var(--glass);border:1px solid var(--line)}
+.arcade-copy{padding:36px;position:relative;z-index:1}.arcade-copy h3{font-size:clamp(1.8rem,3.5vw,2.7rem);margin:10px 0 12px}.arcade-copy p{color:var(--muted);margin:14px 0;line-height:1.65}
+.arcade-art{position:relative;min-height:300px;overflow:hidden;background:linear-gradient(145deg,#27163d,#151f39)}.arcade-art img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}.arcade-art::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,8,24,.75),transparent 45%)}.arcade-art span{position:absolute;bottom:18px;left:22px;font-size:.75rem;font-weight:800;letter-spacing:.15em;z-index:1;color:white}
+.brand-home .skills .card p{color:var(--muted);font-size:.92rem;margin:8px 0 14px;line-height:1.55}.brand-home .b-bio p+p{margin-top:14px}
+#apps,#experience{scroll-margin-top:95px}
+@media(max-width:820px){.brand-home .hero .wrap{grid-template-columns:minmax(0,1fr)}.brand-home .orbit-wrap{order:0}.brand-home .brand-technologies{font-size:clamp(2.5rem,8vw,4.7rem)}.arcade-feature{grid-template-columns:1fr}.arcade-art{order:-1;min-height:215px}.arcade-copy{padding:26px}.brand-home .stats.s3 .stat:last-child{grid-column:1/-1;border-right:0}.brand-home .stats.s3 .stat:last-child b{font-size:2.5rem}}

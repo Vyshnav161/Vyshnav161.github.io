@@ -84,7 +84,7 @@
   /* typing */
   var t=$('#typed');
   if(t){
-    var words=['Flutter apps','healthcare software','medical machine integrations','things people use daily'],wi=0,ci=0,del=false;
+    var words=['mobile apps','browser games','web experiences','useful software'],wi=0,ci=0,del=false;
     if(reduce){t.textContent=words[0];t.style.animation='none';t.style.border='0'}
     else (function tick(){
       var w=words[wi];t.textContent=w.slice(0,ci);
